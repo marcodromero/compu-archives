@@ -477,8 +477,15 @@ const cds: CDDataType[] = [
   },
   {
     code: 'bc08cd01',
-    title: "Oddworld Abe's Oddysee",
-    content: ["Oddworld Abe's Oddysee"],
+    title: "Oddworld Abe's Oddysee + Internet gratis Advance",
+    content: [
+      "Oddworld Abe's Oddysee",
+      'Discador Advance',
+      'Microsoft Chat',
+      'Netscape Navigator',
+      'Microsoft Internet Explorer',
+      'Real Player',
+    ],
     images: bc08CD01ImagesArray,
     steam: 'https://store.steampowered.com/app/15700/Oddworld_Abes_Oddysee',
   },
@@ -498,11 +505,8 @@ const cds: CDDataType[] = [
   },
   {
     code: 'bc11cd01',
-    title: 'Speedboat attack + Imágenes para tu música',
-    content: [
-      'Speedboat attack',
-      'Programas para visualizar imágenes mientras escuchás música',
-    ],
+    title: 'Speedboat attack + Caleidoscopio musical',
+    content: ['Speedboat attack', 'Caleidoscopio musical (See it)'],
     images: bc11CD01ImagesArray,
     wish: 'https://www.gog.com/dreamlist/game/speedboat-attack',
   },
@@ -526,13 +530,18 @@ const cds: CDDataType[] = [
   {
     code: 'bc14cd01',
     title: 'Total Soccer 2000 + Triple Tetris',
-    content: ['Total Soccer 2000 (Juego completo)', 'Triple Tetris'],
+    content: [
+      'Total Soccer 2000 (Juego completo)',
+      'BeeTris',
+      'Fructus',
+      'Proto',
+    ],
     images: bc14CD01ImagesArray,
     wish: 'https://www.gog.com/dreamlist/game/total-soccer-2000',
   },
   {
     code: 'bc15cd01',
-    title: 'Toyland Racing',
+    title: 'Toyland Racing + 5 Demos',
     content: [
       'Toyland Racing',
       'Starlancer (Demo)',
@@ -546,10 +555,10 @@ const cds: CDDataType[] = [
   },
   {
     code: 'bc16cd01',
-    title: 'G-Tok Batalla Espacial',
+    title: 'G-Tok Batalla Espacial + Super salvapantallas 3D',
     content: [
       'G-Tok Batalla Espacial (G-tok: The defender)',
-      'Super salvapantallas 3D',
+      'Super salvapantallas 3D (3-D Fotocube)',
     ],
     images: bc16CD01ImagesArray,
   },
@@ -558,7 +567,7 @@ const cds: CDDataType[] = [
     title: 'Rollerbot el robot cometodo + Kit digital para papeleria personal',
     content: [
       'Rollerbot el robot cometodo (Rollerbot: Time Journey)',
-      'Kit digital para papeleria personal',
+      'Kit digital para papeleria personal (Cliparts para office)',
     ],
     images: bc17CD01ImagesArray,
   },

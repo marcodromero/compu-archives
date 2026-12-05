@@ -11,6 +11,11 @@ const sources: sourcesType[] = [
   },
   {
     description:
+      'Biblioteca Nacional Mariano Moreno: Cuenta con las revistas 1-19, 21, 23 y 24',
+    url: 'https://catalogo.bn.gov.ar/F/K2SLHF1NPK476ALGIR6YQMDE8YPTVCX4S1EFQXMFN8FRQFNRDK-21699?func=find-b&find_code=WRD&request=billiken+compu',
+  },
+  {
+    description:
       'Canal GeoDiego en Youtube: Muestra su colección de revistas y CDs',
     url: 'https://www.youtube.com/watch?v=nc6ZRu0RCqg',
   },

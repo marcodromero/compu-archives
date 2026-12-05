@@ -21,7 +21,7 @@ import bcCover20 from '../assets/images/covers/bc20.jpg';
 import bcCover21 from '../assets/images/covers/bc21.jpg';
 import bcCover22 from '../assets/images/covers/bc22.jpg';
 import bcCover23 from '../assets/images/covers/bc23.jpg';
-import bcCover24 from '../assets/images/covers/no-image.jpg';
+import bcCover24 from '../assets/images/covers/bc24.jpg';
 import bcCover25 from '../assets/images/covers/no-image.jpg';
 import bcCover26 from '../assets/images/covers/no-image.jpg';
 import bcCover27 from '../assets/images/covers/bc27.jpg';
@@ -143,7 +143,8 @@ const magazines: magazinesType[] = [
     cover: bcCover08,
     published: 'Mayo de 2000',
     cds: [{ code: 'bc08cd01', preview: bc08Cd01Preview }],
-    description: "Oddworld Aby's odysee",
+    description:
+      "Oddworld Aby's odysee + Internet gratis Advance + 4 Programas",
   },
   {
     edition: '09',
@@ -166,7 +167,7 @@ const magazines: magazinesType[] = [
     published: 'Agosto de 2000',
     cds: [{ code: 'bc11cd01', preview: bc11Cd01Preview }],
     video: bc11Video,
-    description: 'Speedboat Attack + Programas',
+    description: 'Speedboat Attack + Caleidoscopio musical',
   },
   {
     edition: '12',
@@ -204,7 +205,7 @@ const magazines: magazinesType[] = [
     cover: bcCover16,
     published: 'Enero de 2001',
     cds: [{ code: 'bc16cd01', preview: bc16Cd01Preview }],
-    description: 'G-Tok: Batalla espacial + Salvapantallas 3D',
+    description: 'G-Tok: Batalla espacial + Super salvapantallas 3D',
   },
   {
     edition: '17',
@@ -286,7 +287,7 @@ const magazines: magazinesType[] = [
       { code: 'bc24cd02', preview: bc24Cd02Preview },
       { code: 'bc24cd03', preview: bc24Cd03Preview },
     ],
-    description: 'Seven Kingdoms + Enciclopedia de la naturaleza',
+    description: 'Seven Kingdoms + Enciclopedia de la naturaleza + 4 demos',
   },
   {
     edition: '25',

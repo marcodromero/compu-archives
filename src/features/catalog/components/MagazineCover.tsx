@@ -7,7 +7,7 @@ export default function MagazineCover({ urlCover }: MagazineCoverProps) {
     <div className='flex justify-center items-center w-full md:w-[250px] h-[400px] md:h-[308px] border-ridge  bg-black'>
       <img
         src={urlCover}
-        className=' w-full md:w-[250px] h-full object-cover'
+        className=' w-full md:w-[250px] h-full object-fill'
         alt='Portada de la revista'
       />
     </div>
